@@ -1,0 +1,25 @@
+{
+  "id": "streamelements",
+  "name": {
+    "en": "StreamElements",
+    "ru": "StreamElements",
+    "uk": "StreamElements"
+  },
+  "description": {
+    "en": "Track StreamElements donations via WebSocket.",
+    "ru": "Отслеживание донатов StreamElements через WebSocket.",
+    "uk": "Відстеження донатів StreamElements через WebSocket."
+  },
+  "type": "platform.donation",
+  "version": "1.0.0",
+  "author": "RocketMan System",
+  "icon": "logo.svg",
+  "permissions": [
+    "NETWORK_REQUEST",
+    "NETWORK_WEBSOCKET",
+    "DASHBOARD_EVENTS",
+    "STATUS",
+    "NOTIFY"
+  ],
+  "app_version": "1.0.33"
+}
