@@ -132,9 +132,9 @@ async function connect() {
       status.Update({
         current: 'error',
         message: {
-          en: 'Failed to get channel ID',
-          ru: 'Не удалось получить ID канала',
-          uk: 'Не вдалося отримати ID каналу',
+          en: 'Could not get the channel ID. Check the JWT token in the addon settings',
+          ru: 'Не удалось получить ID канала. Проверьте JWT токен в настройках аддона',
+          uk: 'Не вдалося отримати ID каналу. Перевірте JWT токен у налаштуваннях аддона',
         },
       });
       scheduleReconnect();
@@ -148,9 +148,9 @@ async function connect() {
     status.Update({
       current: 'error',
       message: {
-        en: 'Connection failed',
-        ru: 'Ошибка подключения',
-        uk: 'Помилка підключення',
+        en: 'Could not connect to StreamElements. Check your network; retrying automatically',
+        ru: 'Не удалось подключиться к StreamElements. Проверьте сеть; повторим автоматически',
+        uk: 'Не вдалося підключитися до StreamElements. Перевірте мережу; повторимо автоматично',
       },
     });
     scheduleReconnect();
@@ -194,9 +194,9 @@ async function connect() {
           status.Update({
             current: 'error',
             message: {
-              en: 'Auth failed',
-              ru: 'Ошибка аутентификации',
-              uk: 'Помилка аутентифікації',
+              en: 'StreamElements rejected the JWT token. Check it in the addon settings',
+              ru: 'StreamElements отклонил JWT токен. Проверьте его в настройках аддона',
+              uk: 'StreamElements відхилив JWT токен. Перевірте його в налаштуваннях аддона',
             },
           });
         }
@@ -227,7 +227,11 @@ async function connect() {
     ws = null;
     status.Update({
       current: 'offline',
-      message: { en: 'Disconnected', ru: 'Отключено', uk: 'Відключено' },
+      message: {
+        en: 'Connection closed. Reconnecting',
+        ru: 'Соединение закрыто. Переподключение',
+        uk: "З'єднання закрито. Перепідключення",
+      },
     });
     scheduleReconnect();
   });
@@ -236,9 +240,9 @@ async function connect() {
     status.Update({
       current: 'error',
       message: {
-        en: 'Connection error',
-        ru: 'Ошибка соединения',
-        uk: "Помилка з'єднання",
+        en: 'Connection error. Check your network; reconnecting',
+        ru: 'Ошибка соединения. Проверьте сеть; переподключение',
+        uk: "Помилка з'єднання. Перевірте мережу; перепідключення",
       },
     });
   });
