@@ -1,0 +1,32 @@
+{
+  "manifest.json": {
+    "mtime": 1783885242.044844,
+    "seen": 1788278138.0524366,
+    "ast_hash": "8f43c560ce6c76597436cb250560cebc",
+    "semantic_hash": "8f43c560ce6c76597436cb250560cebc"
+  },
+  "package.json": {
+    "mtime": 1783883140.6719358,
+    "seen": 1788278138.052439,
+    "ast_hash": "b18f9c65c17731e4bac8c7230786ca34",
+    "semantic_hash": "b18f9c65c17731e4bac8c7230786ca34"
+  },
+  "scripts/build.mjs": {
+    "mtime": 1783883140.6724818,
+    "seen": 1788278138.0524406,
+    "ast_hash": "ee784290b1afba7684d1656f34a93145",
+    "semantic_hash": "ee784290b1afba7684d1656f34a93145"
+  },
+  "src/index.ts": {
+    "mtime": 1783885292.1084037,
+    "seen": 1788278138.0524418,
+    "ast_hash": "812e724316ef9bcc88907a08759b4d0d",
+    "semantic_hash": "812e724316ef9bcc88907a08759b4d0d"
+  },
+  "tsconfig.json": {
+    "mtime": 1783883140.6736298,
+    "seen": 1788278138.0524428,
+    "ast_hash": "a6747d5ed53b6169d7b1835f97397a22",
+    "semantic_hash": "a6747d5ed53b6169d7b1835f97397a22"
+  }
+}
