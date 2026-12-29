@@ -101,9 +101,9 @@ async function connect() {
     status.Update({
       current: 'offline',
       message: {
-        en: 'Configure JWT token in settings',
-        ru: 'Настройте JWT токен в параметрах',
-        uk: 'Налаштуйте JWT токен в параметрах',
+        en: 'Not authorized. Enter the JWT token in the addon settings',
+        ru: 'Не авторизован. Укажите JWT токен в настройках аддона',
+        uk: 'Не авторизовано. Вкажіть JWT токен у налаштуваннях аддона',
       },
     });
     return;
